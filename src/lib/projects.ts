@@ -20,6 +20,17 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    slug: "hotel-management",
+    title: "Hotel Management",
+    description: {
+      en: "A multi-tenant REST API for running hotels. Each company manages its own hotels, rooms, guests, bookings, payments and staff, and can never see another company's data. Guests book online without an account, and a PostgreSQL exclusion constraint rules out double bookings even under concurrent requests. JWT roles with rotating refresh tokens, encrypted guest data, GDPR export and erasure, and 194 unit and integration tests.",
+      da: "Et multi-tenant REST-API til drift af hoteller. Hver virksomhed styrer sine egne hoteller, værelser, gæster, bookinger, betalinger og medarbejdere og kan aldrig se andre virksomheders data. Gæster booker online uden konto, og en exclusion constraint i PostgreSQL udelukker dobbeltbookinger selv ved samtidige forespørgsler. JWT-roller med roterende refresh-tokens, krypterede gæstedata, GDPR-eksport og -sletning samt 194 unit- og integrationstests.",
+    },
+    tech: ["C#", ".NET", "ASP.NET Core", "Entity Framework Core", "PostgreSQL", "Testcontainers", "Docker"],
+    category: "backend",
+    repoUrl: "https://github.com/Mart6110/Hotel-management",
+  },
+  {
     slug: "price-tracker",
     title: "PriceTracker",
     description: {
